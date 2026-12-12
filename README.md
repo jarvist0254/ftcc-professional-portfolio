@@ -2,6 +2,8 @@
 
 **Junior cybersecurity and security operations. I build systems that check their own work, and I document what they cannot prove.**
 
+**Community:** [Join the JE Horizon Discord][je-horizon-discord] for questions, benchmarks, and early access.
+
 CompTIA A+, Network+, Security+ · A.A.S. System Security and Analysis
 Hope Mills, North Carolina — open to remote
 
@@ -149,3 +151,7 @@ I would rather you know that from the page than discover it in an interview.
   url = {https://github.com/jarvist0254/ftcc-professional-portfolio}
 }
 ```
+
+Questions or feedback? [Join the JE Horizon Discord][je-horizon-discord].
+
+[je-horizon-discord]: https://discord.gg/PtuHZDv5ju
