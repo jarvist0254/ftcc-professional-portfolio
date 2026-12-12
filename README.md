@@ -135,3 +135,17 @@ I would rather you know that from the page than discover it in an interview.
 - **GitHub:** https://github.com/jarvist0254/ftcc-professional-portfolio
 
 *Available for junior security roles — remote, or in the Fayetteville and Raleigh area.*
+
+## Attribution
+
+> Thomas D. Jarvis, JE Horizon LLC (https://jehorizon.com)
+
+```bibtex
+@misc{jarvis2026ftccprofessionalportfolio,
+  author = {Jarvis, Thomas D.},
+  title = {{Thomas Jarvis Professional Portfolio}},
+  organization = {JE Horizon LLC},
+  year = {2026},
+  url = {https://github.com/jarvist0254/ftcc-professional-portfolio}
+}
+```
