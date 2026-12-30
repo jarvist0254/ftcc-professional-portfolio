@@ -1,3 +1,8 @@
+<!-- jeh-hero -->
+> [!IMPORTANT]
+> **Patent Pending (Pool Forge / J-Link — JE Horizon LLC):** **J-Link** is core technology within **[Pool Forge](https://github.com/jarvist0254/poolforge)** ([🪟 Open in Microsoft Store](https://apps.microsoft.com/detail/9PD4M5KH2TQC?launch=true&mode=full) · [jehorizon.com/poolforge](https://jehorizon.com/poolforge/)), JE Horizon LLC's **patent-pending**, proprietary multi-GPU workload and memory allocation architecture.
+<!-- /jeh-hero -->
+
 # The Harness & J-Link Compute Fabric
 *Engineered 4-bay GPU compute chassis, FreeCAD parametric BRep, and cross-vendor host-staged DMA software fabric.*
 
